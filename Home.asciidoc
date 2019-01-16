@@ -1,0 +1,2 @@
+Welcome to the ideal wiki!
+理想学院安卓APP，涉及登录注册，列表展示，图片处理，时间控件，弹窗控件
